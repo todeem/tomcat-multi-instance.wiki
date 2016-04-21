@@ -16,8 +16,10 @@
         minEvictableIdleTimeMillis="2200000"
     />
 ```
+
 2）编辑文件**web.xml**
 >倒数第二行开始添加内的连接池信息 修改res-ref-name的属性值为context.xml文件内的name属性值
+
 ```xml
     <resource-ref>
             <description>Describe: Mysql db_pool_name </description>
